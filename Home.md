@@ -10,6 +10,5 @@ started!
 3. click on one of the folders
 4. choose download location
 5. extract to wherever you want
-6. add [place-you-extracted-to]\CKNamer\bin to path
-7. to get names, open cmd and type "cknamer generate m" to get a male name,
+7. to get names, open cmd in "[place-you-extracted-to]\CKNamer\bin" and type "cknamer generate m" to get a male name,
    or "cknamer generate f" to get a female name!
