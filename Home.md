@@ -3,7 +3,7 @@
 Hello, welcome to the CKNamer Wiki, here is a tutorial to get you
 started!
 
-## TUTORIAL FOR 0.0.1
+## TUTORIAL FOR [0.0.1](https://github.com/CocoKitty/cknamer/releases/tag/0.0.1 "0.0.1 Release")
 
 1. Go to the 0.0.1 release.
 2. look at the bottom where it says assets
